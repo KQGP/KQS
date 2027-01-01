@@ -41,7 +41,7 @@ KQS/
 - SQL Server (Express/LocalDB) with a database named `KQS`
 
 ### Setup
-1. Restore/create the `KQS` database on `Server=.` (connection string in forms).
+1. Create the `KQS` database on `Server=.`. The repository does not include a schema script, so create the tables to match the queries in the forms.
 2. Open `KQS.sln` in Visual Studio.
 3. Build & run (F5).
 
